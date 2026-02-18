@@ -1,70 +1,102 @@
-# Getting Started with Create React App
+# 🏨 Elara Hotel & Spa — Multi-Page Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A premium, fully responsive 4-page hotel website built with React + React Router.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📁 Folder Structure
 
-### `npm start`
+```
+elara-hotel/
+├── public/
+│   └── index.html
+├── src/
+│   ├── App.jsx                  ← Router setup, layout wrapper
+│   ├── index.js                 ← React entry point
+│   │
+│   ├── components/
+│   │   ├── Navbar.jsx           ← Fixed nav, mobile menu, scroll behavior
+│   │   ├── Footer.jsx           ← Links, socials, contact info
+│   │   └── Reveal.jsx           ← Scroll-triggered animation wrapper
+│   │
+│   ├── pages/
+│   │   ├── HomePage.jsx         ← Hero, marquee, about, services, testimonials, CTA
+│   │   ├── RoomsPage.jsx        ← Room grid, filters, detail modal
+│   │   ├── GalleryPage.jsx      ← Masonry gallery, category filter, lightbox
+│   │   └── ContactPage.jsx      ← Form, map, contact info, FAQ accordion
+│   │
+│   └── styles/
+│       └── global.css           ← Design tokens, animations, utility classes
+│
+├── package.json
+└── README.md
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Setup & Run
 
-### `npm test`
+```bash
+# 1. Install dependencies
+npm install
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+# 2. Start dev server (opens at http://localhost:3000)
+npm start
 
-### `npm run build`
+# 3. Production build
+npm run build
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📄 Pages
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+| Route      | Page         | Contents |
+|------------|--------------|----------|
+| `/`        | Home         | Hero, marquee strip, About section, Services grid, Feature callout, Testimonial carousel, CTA |
+| `/rooms`   | Rooms & Suites | Category filter tabs, 6 room cards, detail modal, amenities grid, CTA |
+| `/gallery` | Photo Gallery | Category filter pills, masonry grid, hover effects, lightbox with arrows, stats strip |
+| `/contact` | Contact Us   | Contact strip, reservation form, map placeholder, FAQ accordion |
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🎨 Design System
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Token         | Value     | Use |
+|---------------|-----------|-----|
+| `--cream`     | `#F8F4EE` | Page background |
+| `--beige`     | `#EDE8DF` | Secondary sections |
+| `--gold`      | `#C9A84C` | Accents, CTAs, borders |
+| `--charcoal`  | `#1E1E1E` | Dark sections, text |
+| `--slate`     | `#5A5A5A` | Body copy |
+| `--mist`      | `#9A9590` | Labels, secondary text |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+**Fonts:**
+- **Display:** Cormorant Garamond — editorial, romantic, refined
+- **Body:** DM Sans — clean, minimal, highly legible
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## ✨ Features
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- ✅ **4 fully distinct pages** with React Router
+- ✅ **Page transitions** — fade-up animation on route change
+- ✅ **Scroll-reveal animations** — Intersection Observer on every section
+- ✅ **Mobile responsive** — full-screen hamburger menu, fluid grids
+- ✅ **Rooms page** — filter tabs, hover cards, full detail modal
+- ✅ **Gallery page** — category filter, masonry layout, lightbox with prev/next
+- ✅ **Contact page** — multi-field form, loading state, success screen, FAQ accordion
+- ✅ **Testimonial carousel** — auto-rotating with dot controls
+- ✅ **Marquee strip** — animated scrolling text
+- ✅ **404 page** — custom branded not-found page
+- ✅ Zero external UI library dependencies
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🧩 Reusable Components
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+| Component   | Props | Description |
+|-------------|-------|-------------|
+| `<Navbar>`  | —     | Fixed, transparent on hero, frosted glass on scroll, mobile hamburger |
+| `<Footer>`  | —     | Social icons, nav links, service list, contact info |
+| `<Reveal>`  | `delay`, `direction`, `style` | Scroll-triggered fade/slide animation wrapper |
